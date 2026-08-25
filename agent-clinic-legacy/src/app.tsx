@@ -9,6 +9,7 @@ import { ailmentsRouter } from "./routes/ailments";
 import { therapiesRouter } from "./routes/therapies";
 import { appointmentsRouter } from "./routes/appointments";
 import { dashboardRouter } from "./routes/dashboard";
+import { reviewsRouter } from "./routes/reviews";
 import { logger } from "./middleware/logger";
 
 export function createApp(db: Database.Database) {
@@ -20,6 +21,7 @@ export function createApp(db: Database.Database) {
   app.get("/", (c) => c.html(<Home />));
   app.route("/agents", agentsRouter(db));
   app.route("/agents", appointmentsRouter(db));
+  app.route("/", reviewsRouter(db));
   app.route("/ailments", ailmentsRouter(db));
   app.route("/therapies", therapiesRouter(db));
   app.route("/dashboard", dashboardRouter(db));

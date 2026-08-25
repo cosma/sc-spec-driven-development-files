@@ -27,3 +27,22 @@ export interface Appointment {
   status: string;
   created_at: string;
 }
+
+export interface Review {
+  id: number;
+  agent_id: number;
+  client_id: number;
+  rating: number;
+  comment?: string;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface ReviewAggregation {
+  id: number;
+  agent_id: number;
+  avg_rating: number;
+  total_reviews: number;
+  rating_distribution: Record<string, number>;
+  updated_at: string;
+}
