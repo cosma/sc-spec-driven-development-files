@@ -1,0 +1,106 @@
+# Validation Plan: [Feature Name]
+
+How to verify the feature is complete and working correctly.
+
+## Acceptance Criteria
+
+Feature is ready to merge when:
+- [ ] [Criterion 1]
+- [ ] [Criterion 2]
+- [ ] [Criterion 3]
+
+## Functional Scenarios
+
+### Happy Path: [Scenario Name]
+**Steps:**
+1. [User action 1]
+2. [User action 2]
+3. [Verify result]
+
+**Expected outcome:** [What should happen]
+
+### Edge Case: [Scenario Name]
+**Condition:** [When does this occur?]
+
+**Steps:**
+1. [Step 1]
+2. [Step 2]
+
+**Expected outcome:** [Graceful handling]
+
+## API Response Validation
+
+### Endpoint: [GET /api/path]
+**Request:**
+```json
+{
+  "param1": "value"
+}
+```
+
+**Success Response (200):**
+```json
+{
+  "data": {...},
+  "status": "ok"
+}
+```
+
+**Error Response (400):**
+```json
+{
+  "error": "Invalid parameter",
+  "code": "BAD_REQUEST"
+}
+```
+
+## Frontend Display Validation
+
+### Component: [Component Name]
+- [ ] Renders without errors
+- [ ] Displays data correctly
+- [ ] Styling matches design
+- [ ] Responsive on mobile/tablet/desktop
+- [ ] Accessibility: labels, contrast, keyboard navigation
+
+**Test with:**
+- Browser DevTools (Chrome, Firefox)
+- Screen reader (accessibility)
+- Lighthouse (performance)
+
+## Integration Test Scenarios
+
+### Scenario: [Full workflow name]
+1. [User action 1]
+2. [Verify API call]
+3. [Verify database state]
+4. [Verify UI update]
+5. [Verify persistence]
+
+**Expected:** Feature works end-to-end with real data
+
+## Performance Benchmarks
+
+(If applicable)
+
+- [ ] API response time < X ms
+- [ ] Page load time < X ms
+- [ ] Database query < X ms
+
+**Test with:** Load testing tool, browser profiler
+
+## Browser/Device Coverage
+
+Test on:
+- [ ] Chrome (latest)
+- [ ] Firefox (latest)
+- [ ] Safari (latest)
+- [ ] Mobile Safari (iOS)
+- [ ] Mobile Chrome (Android)
+
+## Regression Testing
+
+Check that existing features still work:
+- [ ] [Feature A] still works
+- [ ] [Feature B] not broken
+- [ ] [Feature C] performance unchanged

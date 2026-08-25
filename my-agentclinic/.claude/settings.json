@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash(git checkout -b feature/.*)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '💡 Tip: Use ./scripts/new-feature-spec.sh <name> to create a feature branch with specs'",
+            "statusMessage": "Checking feature spec workflow..."
+          }
+        ]
+      },
+      {
+        "matcher": "Bash(git commit.*)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if git diff --cached --name-only | grep -q '^specs/'; then spec_dir=$(git diff --cached --name-only | grep '^specs/' | head -1 | cut -d/ -f2 | sort -u); if [ -n \"$spec_dir\" ]; then if [ -f \"specs/$spec_dir/requirements.md\" ] && [ -f \"specs/$spec_dir/plan.md\" ] && [ -f \"specs/$spec_dir/validation.md\" ]; then echo '{\"systemMessage\": \"✓ All spec files present\"}'; else echo '{\"systemMessage\": \"⚠ Missing spec files in specs/'$spec_dir' — expected: requirements.md, plan.md, validation.md\", \"continue\": false, \"stopReason\": \"Commit blocked: missing spec files\"}'; fi; fi; fi",
+            "statusMessage": "Validating spec files..."
+          }
+        ]
+      }
+    ]
+  }
+}

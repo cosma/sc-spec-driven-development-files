@@ -1,0 +1,68 @@
+# Implementation Plan: [Feature Name]
+
+## Overview
+[1-2 sentence summary of what's being built and the approach]
+
+## Task Breakdown
+
+### 1. [Task Group Name] (X days)
+[Description of what this task group accomplishes]
+
+**Subtasks:**
+- [ ] [Subtask 1]
+- [ ] [Subtask 2]
+
+**Files involved:** `src/path/to/file.js`, `db/schema.sql`
+
+**Definition of Done:**
+- [Acceptance criterion 1]
+- [Acceptance criterion 2]
+
+**Effort estimate:** X days
+**Depends on:** [Prior tasks, if any]
+
+### 2. [Task Group Name] (X days)
+[Description]
+
+**Subtasks:**
+- [ ] [Subtask 1]
+- [ ] [Subtask 2]
+
+**Files involved:** `src/path`, `public/html`
+
+**Definition of Done:**
+- [Acceptance criterion 1]
+
+**Effort estimate:** X days
+**Depends on:** Task 1
+
+### 3. [Task Group Name] (X days)
+[Description]
+
+**Subtasks:**
+- [ ] [Subtask 1]
+
+**Files involved:** `test/`, `src/`
+
+**Definition of Done:**
+- [Acceptance criterion 1]
+- All tests passing
+
+**Effort estimate:** X days
+**Depends on:** Task 2
+
+## Implementation Order
+
+Tasks must be completed in order (1 → 2 → 3 → etc.) to satisfy dependencies.
+
+## Total Effort
+
+**X days** ([Assumptions and risks])
+
+## Success Criteria
+
+Feature is complete when:
+- [ ] All tasks are done
+- [ ] Feature works end-to-end as per validation.md
+- [ ] Tests pass
+- [ ] Code reviewed and merged
